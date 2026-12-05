@@ -610,6 +610,9 @@ vendor/firmware/cs40l25a_a2h3.bin
 vendor/firmware/cs40l25a_cal.bin
 vendor/firmware/cs40l25a_cal.wmfw
 
+# Thermal engine
+oem/etc/thermal-engine.conf:vendor/etc/thermal-engine.conf
+
 # Touchscreen firmware
 vendor/firmware/touch_module_id_0x02.img
 
